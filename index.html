@@ -13,7 +13,7 @@ window.wasmBindings = bindings;
 let wasm;
 try {
 
-    wasm = await init({ module_or_path: './open-55c12d7c40763e7e_bg.wasm' });
+    wasm = await init({ module_or_path: './open-e79dd35df5aab68f_bg.wasm' });
 } catch (error) {
     dispatchEvent(new CustomEvent("TrunkApplicationStartupFailed", {detail: {error}}));
     throw error;
@@ -1041,7 +1041,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       margin: 0;
     }
   </style>
-<link rel="modulepreload" href="./open-93d7d89e2b9f9922.js" crossorigin="anonymous" integrity="sha384-BrKpEHGpYxlfLHValCQg8vKN7dmiOCZE6wR0e2SgAZDgdx4lfjsMyvrJzLZ5M/1i"><link rel="preload" href="./open-55c12d7c40763e7e_bg.wasm" crossorigin="anonymous" integrity="sha384-VxvMisbtjJhmbHfoyyO8ZMHvK/k07hUPGPpqOMBJ2AE/bG0XNJz8tZe/tMVOPAhQ" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./open-93d7d89e2b9f9922.js" crossorigin="anonymous" integrity="sha384-BrKpEHGpYxlfLHValCQg8vKN7dmiOCZE6wR0e2SgAZDgdx4lfjsMyvrJzLZ5M/1i"><link rel="preload" href="./open-e79dd35df5aab68f_bg.wasm" crossorigin="anonymous" integrity="sha384-739Fgym77aU4nH+7G6aGHSVPwdWIrwSpAd/koahF/ktpei6nx/9yTwK1qnKHnXoG" as="fetch" type="application/wasm"></head>
 <body>
   <div id="app-stage" data-scene="loading">
     <!-- 3D WebGL2 Canvas（タイトル画面・ロード画面では非表示） -->
